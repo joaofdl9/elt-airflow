@@ -1,0 +1,26 @@
+table_name;create;select;order
+orders;order_id BIGINT;order_id;order_id
+orders;customer_id INT;customer_id;customer_id
+orders;order_date TIMESTAMP;order_date;order_date
+orders;status VARCHAR(50);status;status
+orders;total_amount DECIMAL(10,2);total_amount;total_amount
+orders;created_at TIMESTAMP;created_at;created_at
+orders;updated_at TIMESTAMP;updated_at;updated_at
+products;product_id INT;product_id;product_id
+products;product_name VARCHAR(255);product_name;product_name
+products;category_id INT;category_id;category_id
+products;price DECIMAL(10,2);price;price
+products;stock_quantity INT;stock_quantity;stock_quantity
+products;created_at TIMESTAMP;created_at;created_at
+customers;customer_id INT;customer_id;customer_id
+customers;customer_name VARCHAR(255);customer_name;customer_name
+customers;email VARCHAR(255);email;email
+customers;phone VARCHAR(50);phone;phone
+customers;created_at TIMESTAMP;created_at;created_at
+customers;updated_at TIMESTAMP;updated_at;updated_at
+inventory_movements;movement_id BIGINT;movement_id;movement_id
+inventory_movements;product_id INT;product_id;product_id
+inventory_movements;quantity INT;quantity;quantity
+inventory_movements;movement_type VARCHAR(50);movement_type;movement_type
+inventory_movements;movement_date TIMESTAMP;movement_date;movement_date
+inventory_movements;created_at TIMESTAMP;created_at;created_at

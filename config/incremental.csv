@@ -1,0 +1,11 @@
+table_name,partition_column,window_days,nrt_window_days
+orders,order_date,120,60
+order_items,created_at,120,60
+invoices,invoice_date,120,60
+invoice_items,created_at,120,60
+payments,payment_date,120,60
+shipments,shipped_date,120,60
+inventory_movements,movement_date,90,60
+stock_levels,updated_at,30,7
+customer_interactions,interaction_date,180,60
+support_tickets,created_at,180,60
